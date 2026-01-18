@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+:root {
+  --primary-color: #1D3A6C;
+  --secondary-color: #f1f1f1;
+  --text-color: #333;
+  --white: #ffffff;
+  --heading-font: 'Nunito', sans-serif;
+  --content-font: 'Open Sans', sans-serif;
+  --section-title-size: 26px;
+  --body-font-size: 16px;
+  --title-margin-bottom: 30px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--content-font);
+  font-size: var(--body-font-size);
+  color: var(--text-color);
+  line-height: 1.6;
+  background-color: var(--white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  color: var(--primary-color);
+  margin-bottom: var(--title-margin-bottom);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input {
+  font-family: inherit;
+}
